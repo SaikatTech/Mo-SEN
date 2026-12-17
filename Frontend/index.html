@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08110f">
+  <title>Mo-SEN Studio by Myra's Global Tech</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080b12;--panel:#101725;--line:#27364a;--orange:#ff861a;--blue:#2186e8;--muted:#aab7c7;font:14px/1.4 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);color:#f7f9fc;overflow:hidden}button,input{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:12px;background:#111b2a;padding:10px 16px}button:hover{border-color:#2186e8;background:#16243a}.shell{height:100dvh;display:grid;grid-template-rows:66px minmax(0,1fr);background:radial-gradient(ellipse at 50% -25%,#102c4c 0,transparent 48%),var(--bg)}.topbar{display:flex;align-items:center;gap:24px;padding:0 22px;border-bottom:1px solid #27364a;background:#080b12ee;z-index:5}.brand{display:flex;align-items:center;gap:11px;min-width:210px}.brand-logo{display:block;width:178px;height:auto;max-height:56px;object-fit:contain;background:#fff;border-radius:8px;padding:5px 8px}.studio-name strong{display:block;font-size:13px;letter-spacing:.02em;color:#fff}.studio-name small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.tabs{display:flex;gap:7px}.tab{background:transparent;border-color:transparent;color:#b6c6bc;font-weight:700}.tab[aria-selected=true]{background:#132d49;color:#fff;border-color:#2186e8;box-shadow:inset 0 -2px 0 var(--orange)}.grow{flex:1}.privacy-note{font-size:10px;color:var(--muted)}main{min-height:0;position:relative;overflow:hidden}section[role=tabpanel]{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0}section[hidden]{display:none!important}iframe{display:block;width:100%;height:100%;min-height:0;border:0;background:#080b12}iframe[hidden]{display:none}.dialog{width:min(390px,calc(100vw - 32px));padding:0;background:#101725;color:#f7f9fc;border:1px solid #27364a;border-radius:18px;box-shadow:0 25px 100px #000a}.dialog::backdrop{background:#02040bcc;backdrop-filter:blur(5px)}.dialog-content{padding:24px}.dialog h1{font-size:21px;margin:0 0 7px}.dialog p{font-size:12px;color:var(--muted);margin:0 0 18px}.dialog label{display:block;font-size:11px;margin-bottom:6px}.dialog input{width:100%;background:#080b12;border:1px solid #27364a;border-radius:10px;padding:12px;font-size:18px;letter-spacing:.2em}.error{height:18px;color:#ffaaa1;font-size:11px;margin-top:6px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}.primary{background:var(--orange);border-color:var(--orange);color:#111;font-weight:800}.primary:hover{background:#ffa94d}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:680px){.topbar{height:auto;min-height:68px;padding:9px 12px;gap:10px;flex-wrap:wrap}.shell{grid-template-rows:auto minmax(0,1fr)}.brand{min-width:auto;flex:1}.privacy-note{display:none}.tabs{width:100%;order:3}.tab{flex:1}.tab button{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><img class="brand-logo" src="assets/myras-global-tech-logo.png" alt="Myra’s Global Tech logo"><div class="studio-name"><strong>Mo-SEN Studio</strong><small>by Myra’s Global Tech</small></div></div>
+      <nav class="tabs" role="tablist" aria-label="Dashboard sections">
+        <button class="tab" id="gamesTab" role="tab" aria-selected="true" aria-controls="gamesPanel">Game Library</button>
+        <button class="tab" id="adminTab" role="tab" aria-selected="false" aria-controls="adminPanel">Admin</button>
+      </nav>
+      <div class="grow"></div><span class="privacy-note">Mo-SEN Studio · Interactive Floor</span>
+    </header>
+    <main>
+      <section id="gamesPanel" role="tabpanel" aria-labelledby="gamesTab"><iframe id="gameFrame" src="game-library.html" title="Interactive floor game library" allow="fullscreen; autoplay" allowfullscreen></iframe></section>
+      <section id="adminPanel" role="tabpanel" aria-labelledby="adminTab" hidden><iframe id="adminFrame" title="LiDAR calibration administration" allow="serial; fullscreen" allowfullscreen></iframe></section>
+    </main>
+  </div>
+  <dialog class="dialog" id="adminDialog" aria-labelledby="adminTitle">
+    <form class="dialog-content" id="adminForm">
+      <h1 id="adminTitle">Administrator access</h1>
+      <p>Enter the administrator code to access this page.</p>
+      <label for="adminCode">Enter Code Below</label>
+      <input id="adminCode" name="code" type="password" inputmode="numeric" autocomplete="off" pattern="[0-9]{10}" maxlength="10" required>
+      <div class="error" id="adminError" role="alert"></div>
+      <div class="dialog-actions"><button type="button" id="cancelAdmin">Cancel</button><button class="primary" type="submit">Unlock Admin</button></div>
+    </form>
+  </dialog>
+  <script src="dashboard.js"></script>
+</body>
+</html>

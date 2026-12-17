@@ -1,0 +1,8 @@
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+Backend/leaderboard.sqlite3
+.env
+.env.*
+!.env.example

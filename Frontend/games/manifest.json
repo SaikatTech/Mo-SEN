@@ -1,0 +1,15 @@
+{
+  "files": [
+    "monster_smash_sound.js",
+    "animal_creature.js",
+    "dragon_dash.js",
+    "football_kick.js",
+    "laser_dodge.js",
+    "lava_bridge.js",
+    "lava_island_treasure_hunt.js",
+    "monster_smash_arena.js",
+    "ocean_rescue.js",
+    "road_racing.js",
+    "tomato_cutter.js"
+  ]
+}

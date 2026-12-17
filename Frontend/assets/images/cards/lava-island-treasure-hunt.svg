@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Lava Island Treasure Hunt</title>
+  <desc id="desc">A glowing treasure chest on a tropical island surrounded by lava.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102c50"/>
+      <stop offset="1" stop-color="#402345"/>
+    </linearGradient>
+    <linearGradient id="lava" x2="0" y2="1">
+      <stop stop-color="#ffbe47"/>
+      <stop offset=".45" stop-color="#ff6a2a"/>
+      <stop offset="1" stop-color="#bd263d"/>
+    </linearGradient>
+    <linearGradient id="sand" x2="0" y2="1">
+      <stop stop-color="#f8d779"/>
+      <stop offset="1" stop-color="#d89c4c"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff5a3"/>
+      <stop offset=".5" stop-color="#ffc629"/>
+      <stop offset="1" stop-color="#e07b18"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="500" cy="68" r="34" fill="#ffd873" opacity=".85"/>
+  <path d="M0 250Q130 204 250 254T490 245T640 250V360H0Z" fill="url(#lava)"/>
+  <path d="M0 275Q115 230 220 272T430 270T640 270" fill="none" stroke="#ffd053" stroke-width="12" opacity=".8"/>
+  <path d="M64 286Q95 104 320 88Q552 104 583 286Q490 342 320 332Q150 342 64 286Z" fill="url(#sand)" stroke="#ffe8a0" stroke-width="8"/>
+  <path d="M212 167 274 68 312 116 347 55 426 170Z" fill="#483345"/>
+  <path d="m274 68 38 48 35-61 25 46-24 9-27-23-23 27-23-12Z" fill="#fa7744"/>
+  <path d="M290 149q31-31 63 0v28h-63Z" fill="#25263a"/>
+  <g fill="#23835e" stroke="#15563f" stroke-width="4">
+    <path d="M116 208q-4-48 12-84l12 2q-10 45-7 79Z"/>
+    <path d="M438 226q5-56-13-93l13-4q21 41 13 90Z"/>
+  </g>
+  <g fill="none" stroke="#3ed18a" stroke-linecap="round" stroke-width="12">
+    <path d="M131 126q-40-26-70-8M131 126q-21-46-11-71M131 126q18-42 54-45M131 126q37-23 66-8M131 126q-2 43-34 60"/>
+    <path d="M440 134q-39-21-64-4M440 134q-7-40 8-65M440 134q24-40 57-36M440 134q39-15 64 4M440 134q7 39 38 54"/>
+  </g>
+  <ellipse cx="320" cy="257" rx="93" ry="50" fill="#ffb629" opacity=".34" filter="url(#glow)"/>
+  <path d="M262 221h116l-12 73H274Z" fill="#873b2f" stroke="#ffd45c" stroke-width="8"/>
+  <path d="M256 218q10-47 64-47t64 47Z" fill="#a94b32" stroke="#ffd45c" stroke-width="8"/>
+  <path d="M310 219h20v75h-20Z" fill="url(#gold)"/>
+  <path d="M309 239h22v24h-22Z" rx="5" fill="#ffe780" stroke="#bc6b16" stroke-width="4"/>
+  <path d="m294 185 19-28 15 24 15-22 20 34Z" fill="url(#gold)" filter="url(#glow)"/>
+  <g fill="#fff1a8">
+    <path d="m202 195 5 15 16 1-13 9 4 15-12-9-13 9 5-15-13-9 16-1Z"/>
+    <path d="m416 180 4 12 13 1-10 7 4 13-11-8-10 8 4-13-10-7 13-1Z"/>
+    <circle cx="231" cy="275" r="5"/><circle cx="394" cy="284" r="4"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-weight="900" text-anchor="middle">
+    <text x="320" y="334" fill="#fff4c2" font-size="24" letter-spacing="3">TREASURE HUNT</text>
+  </g>
+</svg>

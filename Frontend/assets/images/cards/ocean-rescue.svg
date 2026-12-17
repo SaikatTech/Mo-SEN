@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title">
+  <title id="title">Ocean Rescue underwater scene</title>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35b8c5"/>
+      <stop offset=".48" stop-color="#087b96"/>
+      <stop offset="1" stop-color="#062b49"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx=".5" cy="0" r=".9">
+      <stop offset="0" stop-color="#e0ffff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#b8f5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#98f1ae"/>
+      <stop offset="1" stop-color="#178a78"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#water)"/>
+  <rect width="960" height="540" fill="url(#sunlight)"/>
+  <g fill="#e1ffff" opacity=".14">
+    <path d="M95 0h62L36 430H0z"/>
+    <path d="M330 0h42L221 395h-45z"/>
+    <path d="M638 0h66L511 420h-46z"/>
+    <path d="M875 0h44L736 360h-44z"/>
+  </g>
+  <g fill="none" stroke="#dcfbff" opacity=".55">
+    <circle cx="92" cy="170" r="13"/><circle cx="132" cy="104" r="7"/>
+    <circle cx="820" cy="160" r="11"/><circle cx="778" cy="91" r="6"/>
+    <circle cx="600" cy="265" r="8"/><circle cx="556" cy="220" r="5"/>
+  </g>
+  <path d="M0 461q133-34 265 2t263-2 245 0 187-3v82H0z" fill="#073347"/>
+  <g stroke-linecap="round" fill="none">
+    <g stroke="#22a985" stroke-width="15">
+      <path d="M42 490q18-91-5-183m7 147q50-39 49-91m-46 61q-35-39-29-75"/>
+      <path d="M888 497q-10-88 25-174m-22 136q-45-39-41-91m44 57q38-39 32-76"/>
+    </g>
+    <g stroke="#ff9bb5" stroke-width="13">
+      <path d="M142 493v-98m0 62q-34-12-36-44m36 24q28-20 27-48"/>
+      <path d="M810 493v-83m0 54q-28-12-30-38m30 18q24-18 25-42"/>
+    </g>
+  </g>
+  <g filter="url(#glow)" transform="translate(485 328)">
+    <ellipse cx="-5" cy="7" rx="85" ry="61" fill="url(#shell)" stroke="#d4ffd0" stroke-width="7"/>
+    <path d="M-5-51v116M-82 7h154M-57-35l104 84M-57 48L47-36" fill="none" stroke="#d0ffd0" stroke-width="5" opacity=".8"/>
+    <circle cx="91" cy="-2" r="25" fill="#9cf2a5"/>
+    <circle cx="99" cy="-10" r="4" fill="#082b3d"/>
+    <path d="M-62-39l-25-32m99 30 25-33M-66 44l-22 37m95-31 25 36" stroke="#74dfa0" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(690 254)" fill="#b9f4ff">
+    <path d="M-76 9q28-59 92-31 22 10 34 31l29 11-27 9q-23 42-96 25-31-8-52-30z"/>
+    <path d="M-3-15l23-43 13 51m-89 14-39 25 15-37" fill="#8de5f0"/>
+    <circle cx="27" cy="-8" r="4" fill="#073047"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="900" text-anchor="middle">
+    <text x="480" y="95" font-size="21" letter-spacing="8" fill="#ddffff" opacity=".9">DIVE INTO A BETTER OCEAN</text>
+    <text x="480" y="151" font-size="52" letter-spacing="2" fill="#f3ffff" stroke="#07536d" stroke-width="5" paint-order="stroke">OCEAN RESCUE</text>
+  </g>
+  <g fill="#fff1a8" filter="url(#glow)">
+    <path d="m271 231 7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/>
+    <path d="m792 368 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+  </g>
+</svg>

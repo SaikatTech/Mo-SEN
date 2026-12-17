@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <defs>
+    <linearGradient id="arena" x2="1" y2="1">
+      <stop stop-color="#080b20"/>
+      <stop offset=".52" stop-color="#201047"/>
+      <stop offset="1" stop-color="#07182b"/>
+    </linearGradient>
+    <radialGradient id="portal">
+      <stop stop-color="#67e8f9" stop-opacity=".85"/>
+      <stop offset=".45" stop-color="#a855f7" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king">
+      <stop stop-color="#c4b5fd"/>
+      <stop offset=".55" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#2e1065"/>
+    </radialGradient>
+    <radialGradient id="slime">
+      <stop stop-color="#bbf7d0"/>
+      <stop offset=".62" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#166534"/>
+    </radialGradient>
+    <radialGradient id="lava">
+      <stop stop-color="#fed7aa"/>
+      <stop offset=".58" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#991b1b"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#arena)"/>
+  <g fill="#a5f3fc" opacity=".8">
+    <circle cx="70" cy="58" r="2"/><circle cx="553" cy="65" r="2.5"/>
+    <circle cx="480" cy="41" r="1.5"/><circle cx="119" cy="302" r="2"/>
+    <circle cx="596" cy="270" r="1.5"/><circle cx="38" cy="214" r="1.5"/>
+    <circle cx="348" cy="40" r="1.5"/><circle cx="260" cy="324" r="2"/>
+  </g>
+  <ellipse cx="320" cy="185" rx="286" ry="148" fill="#111633" fill-opacity=".72" stroke="#67e8f9" stroke-opacity=".7" stroke-width="4"/>
+  <ellipse cx="320" cy="185" rx="250" ry="122" fill="none" stroke="#c084fc" stroke-opacity=".34" stroke-width="2"/>
+  <ellipse cx="320" cy="185" rx="183" ry="86" fill="none" stroke="#67e8f9" stroke-opacity=".3" stroke-width="2"/>
+  <g stroke="#67e8f9" stroke-opacity=".22" stroke-width="2">
+    <path d="M37 185h566M320 38v294M108 76l424 218M532 76 108 294"/>
+  </g>
+  <ellipse cx="320" cy="190" rx="118" ry="70" fill="url(#portal)" filter="url(#glow)"/>
+  <ellipse cx="320" cy="190" rx="88" ry="48" fill="none" stroke="#67e8f9" stroke-width="5"/>
+  <ellipse cx="320" cy="190" rx="68" ry="35" fill="none" stroke="#e879f9" stroke-width="3" stroke-dasharray="14 8"/>
+
+  <g transform="translate(166 211)">
+    <ellipse cy="41" rx="43" ry="14" fill="#22d3ee" fill-opacity=".45"/>
+    <path d="M-39 9-51-19l24 12 8-29 17 26 26-10-12 30" fill="#22c55e" stroke="#bbf7d0" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cy="12" rx="37" ry="39" fill="url(#slime)" stroke="#bbf7d0" stroke-width="4"/>
+    <ellipse cx="-13" cy="6" rx="8" ry="11" fill="#fff"/>
+    <ellipse cx="13" cy="6" rx="8" ry="11" fill="#fff"/>
+    <circle cx="-11" cy="8" r="4" fill="#052e16"/><circle cx="15" cy="8" r="4" fill="#052e16"/>
+    <path d="M-9 24q9 10 18 0" fill="none" stroke="#14532d" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(474 214)">
+    <ellipse cy="39" rx="46" ry="13" fill="#fb7185" fill-opacity=".38"/>
+    <path d="m-35-16-15-28 29 11 11-27 21 24 31-10-15 33" fill="#dc2626" stroke="#fed7aa" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cy="9" rx="39" ry="42" fill="url(#lava)" stroke="#fdba74" stroke-width="4"/>
+    <path d="m-25-3 13 13-9 11m36-28-13 13 10 11" fill="none" stroke="#fde047" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="-12" cy="1" rx="7" ry="10" fill="#fff"/>
+    <ellipse cx="13" cy="1" rx="7" ry="10" fill="#fff"/>
+    <circle cx="-11" cy="3" r="3.5" fill="#7f1d1d"/><circle cx="14" cy="3" r="3.5" fill="#7f1d1d"/>
+    <path d="M-8 22q8 8 16 0" fill="none" stroke="#7f1d1d" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(320 160)">
+    <ellipse cy="72" rx="74" ry="21" fill="#a855f7" fill-opacity=".4" filter="url(#glow)"/>
+    <path d="m-59-22-20-48 38 20 18-46 28 40 36-39 10 48 38-20-19 53" fill="#7c3aed" stroke="#fbbf24" stroke-width="6" stroke-linejoin="round"/>
+    <ellipse cy="3" rx="68" ry="75" fill="url(#king)" stroke="#fbbf24" stroke-width="7"/>
+    <path d="m-46-31 23-19 23 19-23 27zm46 0 23-19 23 19-23 27z" fill="#312e81" stroke="#c4b5fd" stroke-width="4"/>
+    <ellipse cx="-24" cy="-12" rx="15" ry="10" fill="#fed7aa"/>
+    <ellipse cx="24" cy="-12" rx="15" ry="10" fill="#fed7aa"/>
+    <circle cx="-24" cy="-12" r="7" fill="#f97316"/><circle cx="24" cy="-12" r="7" fill="#f97316"/>
+    <circle cx="-22" cy="-12" r="3.5" fill="#312e81"/><circle cx="26" cy="-12" r="3.5" fill="#312e81"/>
+    <circle cx="-25" cy="-15" r="2" fill="#fff"/><circle cx="23" cy="-15" r="2" fill="#fff"/>
+    <ellipse cx="-39" cy="8" rx="8" ry="4" fill="#fb7185" fill-opacity=".72"/>
+    <ellipse cx="39" cy="8" rx="8" ry="4" fill="#fb7185" fill-opacity=".72"/>
+    <path d="m0 16 24 23-24 28-24-28z" fill="#fb923c" stroke="#fff7ae" stroke-width="5"/>
+    <circle r="10" cy="39" fill="#fff7ae"/>
+    <path d="M-14 25q14 15 28 0" fill="none" stroke="#2e1065" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#facc15" filter="url(#glow)">
+    <path d="m94 126 5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z"/>
+    <path d="m550 112 4 9 10 1-8 6 2 10-8-5-8 5 2-10-8-6 10-1z"/>
+    <circle cx="246" cy="78" r="4"/><circle cx="395" cy="291" r="4"/>
+  </g>
+</svg>
